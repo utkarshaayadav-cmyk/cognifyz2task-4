@@ -1,0 +1,18 @@
+def fibonacci(n):
+    a=0
+    b=1
+    if n<=0:
+        print("Please enter positive number.")
+    elif n==1:
+        print("fibonacci Sequence:")
+        print(a)
+    else:
+        print("fibonacci Sequence:")
+        print(a, b, end=" ")
+        for i in range(2, n):
+            c = a + b
+            print(c,end=" ")
+            a = b
+            b = c
+terms=int(input("Enter the number of terms:"))
+fibonacci(terms)
